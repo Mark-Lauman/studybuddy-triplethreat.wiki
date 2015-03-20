@@ -4,14 +4,14 @@
   * The project will be coding with the internal coding style.
 
 ## System Diagrams ##
-![System Outline](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/systemOutline.jpg)
-  * System Outline Diagram
+  * System Outline Diagram<br>
+    ![System Outline](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/systemOutline.jpg)
 
-![State Diagram(http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/stateDiagram.jpg)
-  * State Machine Diagram
+  * State Machine Diagram<br>
+    ![State Diagram](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/stateDiagram.jpg)
 
-![UML](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/uml.jpg)
-  * UML Diagram
+  * UML Diagram<br>
+    ![UML](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/uml.jpg)
 
 
 

@@ -1,7 +1,4 @@
-## GUI ##
-
 Our Program will be implemented as GUI to make it user-friendly.
-
 
 ---
 
