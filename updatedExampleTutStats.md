@@ -1,11 +1,13 @@
 ## View Statistic ##
 
-> After login, the user will see this screen, and choose "**Statistics**" to view statistic![http://studybuddy-triplethreat.googlecode.com/files/UC01S.jpg](http://studybuddy-triplethreat.googlecode.com/files/UC01S.jpg)
+After login, the user will see this screen, and choose **"Statistics"** to view statistic<br>
+![Stats](http://www.marklauman.ca/projects/snowbird/A3/images/UC01S.jpg)
 
-> Select a buddy that user wants to see the statistic![http://studybuddy-triplethreat.googlecode.com/files/UC02S.jpg](http://studybuddy-triplethreat.googlecode.com/files/UC02S.jpg)
+Select a buddy that user wants to see the statistic<br>
+![Graph](http://www.marklauman.ca/projects/snowbird/A3/images/UC02S.jpg)
 
 
 
 ---
 
-[Back to User Manual](updatedUserManual.md)
+[Back to User Manual](updatedUserManual)

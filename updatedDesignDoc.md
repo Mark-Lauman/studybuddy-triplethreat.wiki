@@ -1,0 +1,50 @@
+## Guidelines ##
+ * The system will be constructed under Java programming language with the NetBeans IDE.
+
+ * Tortoise SVN is used to keep the data updated and consistence.
+
+ * The project will be coding with the internal [coding style](CodingStyle).
+
+## System Diagrams (created by using NetBeans) ##
+[![State Machine Diagram](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/guiStateDiagram.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/guiStateDiagram.jpg)
+---
+[![Class Diagram A](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramA.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramA.jpg)
+---
+[![Class Diagram B](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramB.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramB.jpg)
+---
+[![Deployment Diagram](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/DeploymentDiagram.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/DeploymentDiagram.jpg)
+
+## Data Requirements ##
+ * A keyboard and a mouse will be used as the inputs to play buddies, and the monitor and speakers will be used as the outputs. For example, the user will have to use keyboard to create a new username and use mouse to choose actions related to the username.
+
+ * A directory will be created of the username when a new username is added. 
+
+ * No password is needed for the system.
+
+ * The results of a user will be stored in a TXT file and will be displayed as a bar graph for statistics purpose. Each line has a score of numbers. 
+
+ * When loading a buddy, its .class will be extracted from its .jar file in order to be executed with the system.
+
+ * .JPEG file and .MP3 files will be used for the system to display images and play sounds.
+
+## Feature Priorty ##
+  * **Version 1:** Version 1 will have the basic menu selection function and GUI. It will have user-login menu, and statistics function to display score trends. Everything is fully implemented here, except for import. For importing,it is almost fully implemented as it can import a .jar file, extract its .class file within its directory and the buddy's name can be displayed on the selection list. The reason why it is "almost fully" is that we do not have a study at this moment to test it out, and it will be fully functioned in Version 2.
+   * [Core Library](updatedFeatureCoreLibrary)
+   * [GUI](updatedFeatureGUI)
+   * [User Login](updatedFeatureUserID)
+   * [User Statistics](updatedFeatureUserStats)
+   * [Import and Export](updatedFeatureImpExp)
+   * [Multimedia](updatedFeatureMultimedia)
+
+  * **Version 2:** Version 2 will have Difficulty Gradient and Multimedia function for buddies.
+   * [Difficulty Gradient](updatedFeatureDifficultyGradient)
+   * Math Buddy   
+   * Science Wiring Buddy
+   * Word Find Buddy 
+
+  * **Version 3:** Version 3 will have the break buddy and Undo feature.
+   * Break Buddy
+   * Undo Feature
+
+----
+[Back to Assignment 3](Assignment3)

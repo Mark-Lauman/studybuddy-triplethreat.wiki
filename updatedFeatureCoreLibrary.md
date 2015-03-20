@@ -11,4 +11,4 @@ Includes methods for:
 
 ---
 
-[Back to User Manual](updatedUserManual.md)
+[Back to User Manual](updatedUserManual)

@@ -2,21 +2,19 @@
 Allan Lei
 
 ### Criteria ###
-A link to the criteria of Assignment 3 can be found [here](http://studybuddy-triplethreat.googlecode.com/svn/wiki/criteria/A3/index.html)
+A link to the criteria of Assignment 3 can be found [here](http://www.marklauman.ca/projects/snowbird/criteria/A3/)
 
 ### Updated Documents ###
-[User Manual](updatedUserManual.md)
+[User Manual](updatedUserManual)
 
-[Design Document](updatedDesignDoc.md)
+[Design Document](updatedDesignDoc)
 
-[Work Distribution](WorkDistri.md)
+[Work Distribution](WorkDistri)
 
-[Source code documentation - JavaDoc](http://studybuddy-triplethreat.googlecode.com/svn/wiki/javaDocs/V1/index.html)
+[Source code documentation - JavaDoc](http://www.marklauman.ca/projects/snowbird/javaDocs/V1/)
 
 ### Unit Tests ###
 
-[User Selection menu](UserSelection.md)
+[User Selection menu](UserSelection)
 
-[Buddy Selection menu](BuddySelection.md)
-
----
+[Buddy Selection menu](BuddySelection)

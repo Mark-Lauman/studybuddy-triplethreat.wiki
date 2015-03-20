@@ -10,23 +10,23 @@ Our system provides an educational learning tool to students of the sixth and se
     * Parents are busy individuals who will occasionally look in on their children.  They may also actively participate, testing the program before their children use it. It is important to treat parents as grade 6 students, so they can correctly interpret how the system works.
 
 ## Features ##
-  * [User Login](updatedFeatureUserID.md)
+  * [User Login](updatedFeatureUserID)
 
-  * [Core Library](updatedFeatureCoreLibrary.md)
+  * [Core Library](updatedFeatureCoreLibrary)
 
-  * [User Statistics](updatedFeatureUserStats.md)
+  * [User Statistics](updatedFeatureUserStats)
 
-  * [Difficulty Gradient](updatedFeatureDifficultyGradient.md)
+  * [Difficulty Gradient](updatedFeatureDifficultyGradient)
 
-  * [Import and Export](updatedFeatureImpExp.md)
+  * [Import and Export](updatedFeatureImpExp)
 
-  * [Plug-in System](updatedFeaturePlugIn.md)
+  * [Plug-in System](updatedFeaturePlugIn)
 
-  * [Program adaptiveness](updatedFeatureAdaptiveness.md)
+  * [Program adaptiveness](updatedFeatureAdaptiveness)
 
-  * [GUI](updatedFeatureGUI.md)
+  * [GUI](updatedFeatureGUI)
 
-  * [Multimedia](updatedFeatureMultimedia.md)
+  * [Multimedia](updatedFeatureMultimedia)
 
 ## Non-Functional Requirements ##
   * **Speed:** With or without saving/loading data, the system should run smoothly. On top of that, if the user performs an action, they system should respond and interact very quickly. The user should not notice the difference.
@@ -45,11 +45,11 @@ Our system provides an educational learning tool to students of the sixth and se
 
 
 ## Example Tutorials ##
-  * [User Login](http://studybuddy-triplethreat.googlecode.com/files/tutorial.avi)
+  * [User Login](http://www.marklauman.ca/projects/snowbird/A5/videos/tutorial.avi)
 
-  * [Add/Import/Export a study buddy](http://studybuddy-triplethreat.googlecode.com/files/addBuddy.avi)
+  * [Add/Import/Export a study buddy](http://www.marklauman.ca/projects/snowbird/A5/videos/addBuddy.avi)
 
-  * [View statistics](http://studybuddy-triplethreat.googlecode.com/files/stats.avi)
+  * [View statistics](http://www.marklauman.ca/projects/snowbird/A5/videos/stats.avi)
 ## Glossary ##
 
   * **Audio** - Sounds stored electronically in different formats, like MP3, WAV...
@@ -93,4 +93,4 @@ Our system provides an educational learning tool to students of the sixth and se
 
 ---
 
-[Back to Assignment 5](Assignment5.md)
+[Back to Assignment 5](Assignment5)

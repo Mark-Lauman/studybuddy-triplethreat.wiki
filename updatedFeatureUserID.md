@@ -5,4 +5,4 @@ At the start of the system, users are able to enter a name of their choosing.  T
 
 ---
 
-[Back to User Manual](updatedUserManual.md)
+[Back to User Manual](updatedUserManual)

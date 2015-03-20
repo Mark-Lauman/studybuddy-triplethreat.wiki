@@ -2,9 +2,9 @@
 Mark Lauman
 
 ### Criteria ###
-A link to the criteria of Assignment 2 can be found [here](http://studybuddy-triplethreat.googlecode.com/svn/wiki/criteria/A2/index.html)
+A link to the criteria of Assignment 2 can be found [here](http://www.marklauman.ca/projects/snowbird/criteria/A2/)
 
 ### Documents ###
-RequirementsDocumentv1
+[Requirements Document](RequirementsDocumentv1)
 
-DesignDocumentv1
+[Design Document](DesignDocumentv1)

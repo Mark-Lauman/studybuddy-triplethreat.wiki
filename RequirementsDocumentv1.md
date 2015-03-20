@@ -12,15 +12,15 @@ This study buddy system can help Grade 6 students study a large amount of subjec
     * Parents are busy individuals who will occasionally look in on their children.  They may also actively participate, testing the program before their children use it. It is important to treat parents as grade 6 students, so they can correctly interpret how the system works.
 
 ## Features ##
-  * [User Login](FeatureUserID.md)
-  * [Core Library](FeatureCoreLibrary.md)
-  * [User Statistics](FeatureUserStats.md)
-  * [Difficulty Gradient](FeatureDifficultyGradient.md)
-  * [Import and Export](FeatureImpExp.md)
-  * [Plug-in System](FeaturePlugIn.md)
-  * [Program adaptiveness](FeatureAdaptiveness.md)
-  * [GUI](FeatureGUI.md)
-  * [Multimedia](FeatureMultimedia.md)
+  * [User Login](FeatureUserID)
+  * [Core Library](FeatureCoreLibrary)
+  * [User Statistics](FeatureUserStats)
+  * [Difficulty Gradient](FeatureDifficultyGradient)
+  * [Import and Export](FeatureImpExp)
+  * [Plug-in System](FeaturePlugIn)
+  * [Program adaptiveness](FeatureAdaptiveness)
+  * [GUI](FeatureGUI)
+  * [Multimedia](FeatureMultimedia)
 
 
 ## Non-fuctional requirements ##
@@ -40,9 +40,9 @@ This study buddy system can help Grade 6 students study a large amount of subjec
 
 
 ## Example Tutorials ##
-  * [Tutorial 1: Logging in for the first time](Tutorial1.md)
-  * [Tutorial 2: Starting up a Study Buddy](Tutorial2.md)
-  * [Tutorial 3: Viewing Your Scores](Tutorial3.md)
+  * [Tutorial 1: Logging in for the first time](Tutorial1)
+  * [Tutorial 2: Starting up a Study Buddy](Tutorial2)
+  * [Tutorial 3: Viewing Your Scores](Tutorial3)
 
 ## Glossary ##
 
@@ -94,4 +94,4 @@ All buddies are file folders filled with .java files.  Every study buddy must ha
 
 ---
 
-[Assignment 2](Assignment2.md)
+[Assignment 2](Assignment2)

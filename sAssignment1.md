@@ -2,7 +2,7 @@
 Vic Kao
 
 ##### Project Website: #####
-To set up a website for the project. You can click on the tab "**Project Home**" to view our homepage.
+To set up a website for the project. You can click on the tab "**Home**" to view our homepage.
 
 ##### Vision and Scope Document: #####
-[Vision and Scope Document](sVisionAndScope.md)
+[Vision and Scope Document](sVisionAndScope)

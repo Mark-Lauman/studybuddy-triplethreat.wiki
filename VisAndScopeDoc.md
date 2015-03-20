@@ -1,7 +1,7 @@
 ### Vision and Scope Document ###
 #### Problem Description: ####
-  * **Project Background:**
-> > Most educational children? software is inflexible and inadaptable.  It is our hope to create an educational "study buddy" system for Grade 6 students that is both of these things.
+  * **Project Background:**<br>
+    Most educational children's software is inflexible and inadaptable.  It is our hope to create an educational "study buddy" system for Grade 6 students that is both of these things.
 
   * **Stakeholders:**
     * Our team.
@@ -16,14 +16,15 @@
       * Can perform basic computer tasks with the mouse and keyboard.
       * Will want to check over the software before their child uses it.
 
-  * **Risks**
-| **Risk**                   | **Occurrence** | **Severity** |
-|:---------------------------|:---------------|:-------------|
-| A team member is hit by a truck | Low | High |
-| Change in requirements | Medium | High |
-| Team member is sick/delayed | Medium | Low |
-| Google Servers Fail | Low | Medium |
-| Team Member's computer is disabled | Low | Medium |
+  * **Risks**<br>
+<table>
+<tr><th>Risk</th>                              <th>Occurrence</th> <th>Severity</th></tr>
+<tr><td>A team member is hit by a truck</td>    <td>Low</td>       <td>High</td></tr>
+<tr><td>Change in requirements</td>             <td>Medium</td>    <td>High</td></tr>
+<tr><td>Team member is sick/delayed</td>        <td>Medium</td>    <td>Low</td></tr>
+<tr><td>Google Servers Fail</td>                <td>Low</td>       <td>Medium</td></tr>
+<tr><td>Team Member's computer is disabled</td> <td>Low</td>       <td>Medium</td></tr>
+</table>
 
   * **Assumptions**
     * Team Members:
@@ -43,29 +44,27 @@
   * **Vision Statement**: We hope to make a system that will assist in home learning.  It will do so by providing third party "study buddies" to users that will teach them grade 6 topics. We also intend to implement our own study buddies, to better test the system and provide users with some starter applications. This system will be written in the Java programming language, to allow cross-platform compatibility.
 
   * **Architectural Diagram**
-![http://studybuddy-triplethreat.googlecode.com/files/ArchDiagram2.png](http://studybuddy-triplethreat.googlecode.com/files/ArchDiagram2.png)
+![Architectural Diagram](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/ArchDiagram2.png)
 
   * **List of Features**
-    1. **User Login**
-> > > Keeps track of different users that use the study buddies.
-    1. **Statistics**
-> > > Keeps track of user's statistics so they can see if they are improving.
-    1. **Variable Learning Curve**
-> > > Activities will depend on the user's statistics of previous use of the system.
-    1. **Plug-in System**
-> > > Third parties can create plug-in study buddies to work with our system
-    1. **GUI**
-
-
-> Our system will use a minimalistic, user-friendly GUI.  It will be tested on Grade 6 students.
-  1. **Replay Value**
-> > The questions and tasks for the study buddy will be on a random generator so that the user will rarely see the same thing appeared as the first question.
-  1. **Multimedia**
-> > Study buddies will use sounds and images.
-  1. **Import Tool**
-> > A tool that allows users to add new buddies easily
-  1. **Export Tool**
-> > A tool that exports installed buddies, so they can be used on other computers.
+    1. **User Login**<br>
+       Keeps track of different users that use the study buddies.
+    1. **Statistics**<br>
+       Keeps track of user's statistics so they can see if they are improving.
+    1. **Variable Learning Curve**<br>
+       Activities will depend on the user's statistics of previous use of the system.
+    1. **Plug-in System**<br>
+       Third parties can create plug-in study buddies to work with our system
+    1. **GUI**<br>
+       Our system will use a minimalistic, user-friendly GUI.  It will be tested on Grade 6 students.
+    1. **Replay Value**<br>
+       The questions and tasks for the study buddy will be on a random generator so that the user will rarely see the same thing appeared as the first question.
+    1. **Multimedia**<br>
+       Study buddies will use sounds and images.
+    1. **Import Tool**<br>
+       A tool that allows users to add new buddies easily
+    1. **Export Tool**<br>
+       A tool that exports installed buddies, so they can be used on other computers.
 
   * **Scope of phased Release**
     1. **Version 1**
@@ -85,4 +84,4 @@
     * Input devices other than the mouse and keyboard.
 
 
-> [Back to Assignment 1](Assignment1.md)
+[Back to Assignment 1](Assignment1)

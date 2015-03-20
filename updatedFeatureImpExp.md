@@ -8,4 +8,4 @@ The system will have functions to allow the import and export of study buddies. 
 
 ---
 
-[Back to User Manual](updatedUserManual.md)
+[Back to User Manual](updatedUserManual)

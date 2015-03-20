@@ -6,4 +6,4 @@ The system will have functions to allow the import and export of study buddies. 
 
 ---
 
-[Back to Requirements Document](RequirementsDocumentv1.md)
+[Back to Requirements Document](RequirementsDocumentv1)
