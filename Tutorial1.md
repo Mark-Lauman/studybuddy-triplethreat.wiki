@@ -5,15 +5,15 @@ First you have to create your own player account. This account will keep track o
 
 ## Step by Step ##
   1. The first screen you will see looks like the one below. Just click on the "New Player" button to begin.<br>
-  ![New Player](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut1Pic1.jpg)
+  ![New Player](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut1Pic1.jpg)
   1. You will be presented with a pop up box. Type in the name of the person you wish to add, and click OK.<br>
-  ![Pop Up](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut1Pic2.jpg)
+  ![Pop Up](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut1Pic2.jpg)
   1. You will notice that your name now appears in the window, inside a gray box. The gray box indicates that your name is selected. To select another name, if one is available, click on that name.  For now, make sure your name is selected.<br>
-     ![User Selection](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut1Pic3.jpg)
+     ![User Selection](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut1Pic3.jpg)
   1. Now that your name is selected, just click the Log In button to log in to the program.<br>
-     ![Log In](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut1Pic4.jpg)
+     ![Log In](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut1Pic4.jpg)
   1. When you want to log out, merely close the program, or click the "Log out" button in the top right corner or close the program window.<br>
-    ![Log Out](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut1Pic5.jpg)<br>
+    ![Log Out](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut1Pic5.jpg)<br>
 Congratulations! You've created your first player account and learned how to log in and out!
 
 ## What Next? ##

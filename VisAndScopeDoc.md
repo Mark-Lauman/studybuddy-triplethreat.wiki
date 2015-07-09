@@ -44,7 +44,7 @@
   * **Vision Statement**: We hope to make a system that will assist in home learning.  It will do so by providing third party "study buddies" to users that will teach them grade 6 topics. We also intend to implement our own study buddies, to better test the system and provide users with some starter applications. This system will be written in the Java programming language, to allow cross-platform compatibility.
 
   * **Architectural Diagram**
-![Architectural Diagram](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/ArchDiagram2.png)
+![Architectural Diagram](http://www.marklauman.ca/sfu/snowbird/A2/images/diagrams/ArchDiagram2.png)
 
   * **List of Features**
     1. **User Login**<br>

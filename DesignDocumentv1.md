@@ -5,13 +5,13 @@
 
 ## System Diagrams ##
   * System Outline Diagram<br>
-    ![System Outline](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/systemOutline.jpg)
+    ![System Outline](http://www.marklauman.ca/sfu/snowbird/A2/images/diagrams/systemOutline.jpg)
 
   * State Machine Diagram<br>
-    ![State Diagram](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/stateDiagram.jpg)
+    ![State Diagram](http://www.marklauman.ca/sfu/snowbird/A2/images/diagrams/stateDiagram.jpg)
 
   * UML Diagram<br>
-    ![UML](http://www.marklauman.ca/projects/snowbird/A2/images/diagrams/uml.jpg)
+    ![UML](http://www.marklauman.ca/sfu/snowbird/A2/images/diagrams/uml.jpg)
 
 
 

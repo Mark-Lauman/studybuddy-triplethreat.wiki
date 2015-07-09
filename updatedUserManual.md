@@ -45,11 +45,11 @@ Our system provides an educational learning tool to students of the sixth and se
 
 
 ## Example Tutorials ##
-  * [User Login](http://www.marklauman.ca/projects/snowbird/A5/videos/tutorial.avi)
+  * [User Login](http://www.marklauman.ca/sfu/snowbird/A5/videos/tutorial.avi)
 
-  * [Add/Import/Export a study buddy](http://www.marklauman.ca/projects/snowbird/A5/videos/addBuddy.avi)
+  * [Add/Import/Export a study buddy](http://www.marklauman.ca/sfu/snowbird/A5/videos/addBuddy.avi)
 
-  * [View statistics](http://www.marklauman.ca/projects/snowbird/A5/videos/stats.avi)
+  * [View statistics](http://www.marklauman.ca/sfu/snowbird/A5/videos/stats.avi)
 ## Glossary ##
 
   * **Audio** - Sounds stored electronically in different formats, like MP3, WAV...

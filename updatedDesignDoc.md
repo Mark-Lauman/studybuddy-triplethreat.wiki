@@ -6,13 +6,13 @@
  * The project will be coding with the internal [coding style](CodingStyle).
 
 ## System Diagrams (created by using NetBeans) ##
-[![State Machine Diagram](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/guiStateDiagram.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/guiStateDiagram.jpg)
+[![State Machine Diagram](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/guiStateDiagram.jpg)](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/guiStateDiagram.jpg)
 ---
-[![Class Diagram A](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramA.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramA.jpg)
+[![Class Diagram A](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/classDiagramA.jpg)](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/classDiagramA.jpg)
 ---
-[![Class Diagram B](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramB.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/classDiagramB.jpg)
+[![Class Diagram B](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/classDiagramB.jpg)](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/classDiagramB.jpg)
 ---
-[![Deployment Diagram](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/DeploymentDiagram.jpg)](http://www.marklauman.ca/projects/snowbird/A5/images/diagrams/systemDiagram/DeploymentDiagram.jpg)
+[![Deployment Diagram](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/DeploymentDiagram.jpg)](http://www.marklauman.ca/sfu/snowbird/A5/images/diagrams/systemDiagram/DeploymentDiagram.jpg)
 
 ## Data Requirements ##
  * A keyboard and a mouse will be used as the inputs to play buddies, and the monitor and speakers will be used as the outputs. For example, the user will have to use keyboard to create a new username and use mouse to choose actions related to the username.

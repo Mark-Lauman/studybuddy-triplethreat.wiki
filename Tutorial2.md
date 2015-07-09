@@ -4,13 +4,13 @@ By now you know you've created your first account logged on to the program. Now 
 ## Step by Step ##
   1. Log in to the program, as [Tutorial 1](Tutorial1) showed you.
   1. The first thing you will see is the screen below. Since we want to start a study buddy, click on the "Study Buddies" button to go to the next screen.<br>
-    ![Study Buddies](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut2Pic1.jpg)
+    ![Study Buddies](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut2Pic1.jpg)
   1. You will notice a list of buddies on the left side of the next screen. One of these buddies is a darker colour than the others. This is because that buddy is selected. The selected buddy is shown in a panel over on the right side of the screen, so you can know more about it.<br>
-    ![Buddy Screen](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut2Pic2.jpg)
+    ![Buddy Screen](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut2Pic2.jpg)
   1. If you want to go back at any time, all you have to do is hit the "Back" button.  This button works in Buddies too.<br>
-    ![Back](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut2Pic3.jpg)
+    ![Back](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut2Pic3.jpg)
   1. To select a new buddy, just click on it. Then click the start button to launch the buddy.<br>
-    ![Start](http://www.marklauman.ca/projects/snowbird/A2/images/tutorialImages/Tut2Pic4.jpg)
+    ![Start](http://www.marklauman.ca/sfu/snowbird/A2/images/tutorialImages/Tut2Pic4.jpg)
 
 Congratulations! You have succeeded in launching your first study buddy!
 

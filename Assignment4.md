@@ -2,10 +2,10 @@
 Vic Kao
 
 ### Criteria ###
-A link to the criteria of Assignment 4 can be found [here](http://www.marklauman.ca/projects/snowbird/criteria/A4/)
+A link to the criteria of Assignment 4 can be found [here](http://www.marklauman.ca/sfu/snowbird/criteria/A4/)
 
 ### Test Plan ###
-[Test Plan](http://www.marklauman.ca/projects/snowbird/A4/testPlan.xls)
+[Test Plan](http://www.marklauman.ca/sfu/snowbird/A4/testPlan.xls)
 
 ### User Manual ###
 [User Manual](updatedUserManual)
@@ -14,7 +14,7 @@ A link to the criteria of Assignment 4 can be found [here](http://www.marklauman
 [Design Document](updatedDesignDoc)
 
 ### Work Assignment Document ###
-[Work Assignment Document](http://www.marklauman.ca/projects/snowbird/A4/testPlan.xls)
+[Work Assignment Document](http://www.marklauman.ca/sfu/snowbird/A4/testPlan.xls)
 
 ### Unit Tests ###
 [User Selection menu](UserSelection)

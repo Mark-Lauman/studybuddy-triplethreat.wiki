@@ -2,7 +2,7 @@
 Allan Lei
 
 ### Criteria ###
-A link to the criteria of Assignment 3 can be found [here](http://www.marklauman.ca/projects/snowbird/criteria/A3/)
+A link to the criteria of Assignment 3 can be found [here](http://www.marklauman.ca/sfu/snowbird/criteria/A3/)
 
 ### Updated Documents ###
 [User Manual](updatedUserManual)
@@ -11,7 +11,7 @@ A link to the criteria of Assignment 3 can be found [here](http://www.marklauman
 
 [Work Distribution](WorkDistri)
 
-[Source code documentation - JavaDoc](http://www.marklauman.ca/projects/snowbird/javaDocs/V1/)
+[Source code documentation - JavaDoc](http://www.marklauman.ca/sfu/snowbird/javaDocs/V1/)
 
 ### Unit Tests ###
 
